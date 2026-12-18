@@ -1,103 +1,160 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Swaroopa's Portfolio</title>
-    <style>
-        body {
-            font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
-            margin: auto;
-            padding: 0%;
-            box-sizing: content-box;
-            background-color: beige;
-        }
-        header,
-        section,
-        footer {
-            opacity: 0;
-            transform: translateY(20px);
-            animation: fadeInUp 1s ease-in-out forwards;
-        }
-        header {
-            background-color: #c59a9a;
-            color: #fff;
-            text-align: center;
-            padding: 1em;
-            animation-delay: 0.5s; /* Add a delay for the header */
-        }
-        section {
-            max-width: 800px;
-            margin: 20px auto;
-            padding: 20px;
-            background-color: #fff;
-            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
-            animation-delay: 1s; /* Adjust the delay for each section */
-        }
-        h1,
-        h2,
-        h3 {
-            color: #333;
-        }
-        footer {
-            text-align: center;
-            padding: 1em;
-            background-color: #333;
-            color: #fff;
-            position: fixed;
-            bottom: 0;
-            width: 100%;
-            animation-delay: 1.5s; /* Add a delay for the footer */
-        }
-        @keyframes fadeInUp {
-            from {
-                opacity: 0;
-                transform: translateY(20px);
-            }
-
-            to {
-                opacity: 1;
-                transform: translateY(0);
-            }
-        }
-    </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#090b12">
+<meta name="description" content="Portfolio of Pudhari Swaroopa — AI/ML developer building practical intelligent applications.">
+<title>Pudhari Swaroopa | AI/ML Developer</title>
+<style>
+:root{--bg:#090b12;--panel:#111522;--panel2:#151b2b;--text:#f3f5fb;--muted:#a5aec2;--line:rgba(255,255,255,.11);--purple:#a78bfa;--cyan:#67e8f9;--pink:#f0abfc;--green:#86efac;--max:1160px}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:88px}body{margin:0;background:var(--bg);color:var(--text);font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;line-height:1.6;overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;z-index:-1;background:radial-gradient(ellipse at 12% 8%,rgba(124,58,237,.17),transparent 34%),radial-gradient(ellipse at 90% 28%,rgba(6,182,212,.12),transparent 30%),linear-gradient(rgba(255,255,255,.018) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.018) 1px,transparent 1px);background-size:auto,auto,42px 42px,42px 42px}
+a{color:inherit;text-decoration:none}.wrap{width:min(var(--max),calc(100% - 44px));margin:auto}
+nav{position:sticky;top:0;z-index:10;background:rgba(9,11,18,.78);backdrop-filter:blur(18px);border-bottom:1px solid var(--line)}
+.navin{height:74px;display:flex;align-items:center;justify-content:space-between}.brand{font-weight:800;letter-spacing:-.04em;font-size:1.08rem}.brand span{color:var(--cyan)}.links{display:flex;gap:26px;align-items:center;color:var(--muted);font-size:.9rem}.links a:hover{color:white}.nav-cta,.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:11px 17px;border-radius:999px;border:1px solid rgba(167,139,250,.45);background:linear-gradient(110deg,rgba(167,139,250,.18),rgba(103,232,249,.1));font-weight:650;font-size:.9rem;transition:.2s}.nav-cta:hover,.btn:hover{transform:translateY(-2px);border-color:var(--cyan)}.menu{display:none;background:none;color:white;border:0;font-size:1.5rem}
+.hero{min-height:690px;display:grid;grid-template-columns:1.15fr .85fr;align-items:center;gap:50px;padding:92px 0 80px}.eyebrow{display:inline-flex;align-items:center;gap:9px;border:1px solid var(--line);background:rgba(255,255,255,.035);border-radius:999px;padding:7px 12px;color:#cbd5e1;font-size:.78rem;letter-spacing:.08em;text-transform:uppercase}.pulse{width:8px;height:8px;background:var(--green);border-radius:50%;box-shadow:0 0 14px var(--green)}h1{font-size:clamp(3.3rem,7.3vw,6.7rem);line-height:.98;letter-spacing:-.075em;margin:27px 0 22px;font-weight:850}.gradient{background:linear-gradient(100deg,var(--purple),var(--cyan) 55%,var(--pink));-webkit-background-clip:text;background-clip:text;color:transparent}.hero p{max-width:620px;color:var(--muted);font-size:1.12rem}.actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}.btn.primary{background:linear-gradient(105deg,#8b5cf6,#0891b2);border:0;color:white}.btn.secondary{background:rgba(255,255,255,.035);border-color:var(--line)}.mini-meta{display:flex;flex-wrap:wrap;gap:22px;margin-top:42px;color:var(--muted);font-size:.86rem}.mini-meta strong{color:white;display:block;font-size:1.12rem}
+.visual{position:relative;min-height:440px;display:grid;place-items:center}.orb{position:absolute;width:330px;height:330px;border-radius:50%;background:radial-gradient(circle at 32% 28%,rgba(240,171,252,.9),rgba(139,92,246,.58) 34%,rgba(8,145,178,.18) 65%,transparent 72%);filter:blur(2px);opacity:.85;animation:float 7s ease-in-out infinite}.orbit{position:absolute;width:410px;height:180px;border:1px solid rgba(103,232,249,.42);border-radius:50%;transform:rotate(-28deg);box-shadow:0 0 35px rgba(103,232,249,.08)}.orbit.two{transform:rotate(55deg);border-color:rgba(167,139,250,.45)}.core-card{position:relative;width:min(340px,90%);padding:25px;border:1px solid rgba(255,255,255,.17);border-radius:24px;background:rgba(13,17,29,.78);backdrop-filter:blur(20px);box-shadow:0 30px 90px rgba(0,0,0,.42)}.code-top{display:flex;gap:7px;margin-bottom:22px}.dot{height:8px;width:8px;border-radius:50%;background:#fb7185}.dot:nth-child(2){background:#fbbf24}.dot:nth-child(3){background:#4ade80}.code{font: .87rem/2 ui-monospace,SFMono-Regular,Consolas,monospace;color:#cbd5e1}.code .key{color:#c4b5fd}.code .val{color:#67e8f9}.float-tag{position:absolute;padding:10px 14px;border:1px solid var(--line);border-radius:13px;background:#111827;color:#e2e8f0;font-size:.8rem;box-shadow:0 12px 35px #0005}.tag1{top:52px;right:2px}.tag2{bottom:60px;left:0}.tag3{bottom:5px;right:22px}
+section{padding:86px 0}.section-head{display:flex;justify-content:space-between;align-items:end;gap:20px;margin-bottom:34px}.kicker{color:var(--cyan);font: .78rem ui-monospace,monospace;letter-spacing:.16em;text-transform:uppercase}.section-head h2{font-size:clamp(2rem,4vw,3.25rem);line-height:1.08;letter-spacing:-.055em;margin:10px 0 0}.section-head p{max-width:440px;color:var(--muted);margin:0}
+.about-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:18px}.panel{background:linear-gradient(145deg,rgba(21,27,43,.92),rgba(13,17,29,.92));border:1px solid var(--line);border-radius:22px;padding:28px}.panel p{color:var(--muted);margin:0 0 14px}.stats{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}.stat{padding:20px;border-radius:16px;background:rgba(255,255,255,.035);border:1px solid var(--line)}.stat strong{font-size:1.8rem;letter-spacing:-.05em;display:block}.stat span{color:var(--muted);font-size:.82rem}
+.skills{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}.skill{padding:22px;border:1px solid var(--line);background:rgba(17,21,34,.8);border-radius:18px}.skill .ico{font-size:1.35rem}.skill h3{margin:12px 0 8px;font-size:1rem}.skill p{margin:0;color:var(--muted);font-size:.88rem}
+.projects{display:grid;grid-template-columns:repeat(2,1fr);gap:17px}.project{position:relative;overflow:hidden;padding:25px;border:1px solid var(--line);border-radius:21px;background:linear-gradient(145deg,#151b2b,#0e1220);transition:.25s}.project:hover{transform:translateY(-5px);border-color:rgba(103,232,249,.42)}.project:after{content:"";position:absolute;width:190px;height:190px;border-radius:50%;right:-100px;top:-110px;background:rgba(139,92,246,.12);filter:blur(5px)}.project-top{display:flex;align-items:center;justify-content:space-between;gap:10px}.project-icon{width:42px;height:42px;display:grid;place-items:center;border-radius:13px;background:rgba(167,139,250,.14);font-size:1.2rem}.status{font-size:.7rem;color:var(--green);border:1px solid rgba(134,239,172,.25);padding:5px 9px;border-radius:99px}.project h3{font-size:1.22rem;margin:18px 0 8px;letter-spacing:-.025em}.project p{color:var(--muted);font-size:.9rem;margin:0 0 18px}.chips{display:flex;flex-wrap:wrap;gap:7px}.chips span{font-size:.72rem;color:#cbd5e1;border:1px solid var(--line);padding:5px 9px;border-radius:99px;background:rgba(255,255,255,.025)}
+.timeline{display:grid;grid-template-columns:1fr 1fr;gap:18px}.item{padding:23px 24px;border-left:2px solid rgba(103,232,249,.55);background:rgba(17,21,34,.72);border-radius:0 16px 16px 0}.item small{color:var(--cyan);font: .75rem ui-monospace,monospace}.item h3{margin:8px 0 5px;font-size:1.05rem}.item p{color:var(--muted);font-size:.88rem;margin:0}
+.cert-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}.cert{padding:17px 19px;border:1px solid var(--line);background:rgba(17,21,34,.7);border-radius:14px;color:#e2e8f0;font-size:.9rem}.cert span{display:block;color:var(--muted);font-size:.78rem;margin-top:4px}
+.contact{position:relative;overflow:hidden;text-align:center;padding:62px 25px;border:1px solid rgba(167,139,250,.3);border-radius:28px;background:radial-gradient(ellipse at 50% 0%,rgba(124,58,237,.22),transparent 55%),#111522}.contact h2{font-size:clamp(2.2rem,5vw,4rem);letter-spacing:-.06em;margin:10px 0}.contact p{color:var(--muted);max-width:560px;margin:0 auto 25px}.socials{display:flex;justify-content:center;flex-wrap:wrap;gap:12px;margin-top:20px}.socials a{color:#cbd5e1;font-size:.88rem;border-bottom:1px solid rgba(103,232,249,.4);padding-bottom:3px}
+footer{padding:30px 0 40px;color:#778198;font-size:.8rem}.foot{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .7s ease,transform .7s ease}.reveal.show{opacity:1;transform:none}
+@keyframes float{0%,100%{transform:translateY(0) scale(1)}50%{transform:translateY(-18px) scale(1.035)}}
+@media(max-width:850px){.hero{grid-template-columns:1fr;padding-top:72px;gap:20px}.visual{min-height:390px}.skills{grid-template-columns:repeat(2,1fr)}.about-grid{grid-template-columns:1fr}.section-head{display:block}.section-head p{margin-top:14px}.timeline{grid-template-columns:1fr}}
+@media(max-width:620px){.wrap{width:min(100% - 30px,var(--max))}.navin{height:66px}.menu{display:block}.links{display:none;position:absolute;top:66px;left:0;right:0;padding:20px;background:#0c101b;border-bottom:1px solid var(--line);flex-direction:column;align-items:flex-start}.links.open{display:flex}.nav-cta{display:none}h1{font-size:3.45rem}.hero{min-height:0;padding:70px 0 50px}.visual{min-height:330px}.orb{width:245px;height:245px}.orbit{width:300px;height:135px}.tag1{right:-3px;top:30px}.tag2{left:-3px;bottom:42px}.tag3{right:0;bottom:0}.projects,.cert-grid{grid-template-columns:1fr}section{padding:65px 0}.panel{padding:22px}.skills{gap:10px}.skill{padding:17px}.foot{display:block}.foot span{display:block;margin-top:6px}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
+</style>
 </head>
 <body>
-    <header>
-        <h1> Portfolio </h1>
-    </header>
-    <section>
-        Hello there! I'm Pudhari Swaroopa, an 18-year-old passionate learner.
-        <br>
-    </section>
-    <main style="color: rosybrown;background: azure; ">
-        <section>
-            <b>Education:</b> Currently, I am pursuing a degree in Computer Science Engineering with a specialization in AI & ML at CMR Institute of Technology(2023-2027). I completed my Intermediate education at PAGE Junior College with a 95.1% score (2021-2023) and attended Johnson Grammar School, ICSE, where I achieved 89.8% in 10th grade (2021).
-        </section>
-        <section>
-            <b>Passions & Hobbies:</b> Beyond the professional arena, I am interested in drawing and painting, which enhances my creativity skills.
-        </section>
-        <section>
-            <b>Goals:</b> Looking ahead, my goal is to work on exciting projects as I aspire to be a Software Engineer.
-        </section>
-    </main>
-    <footer>
-        <h6>Contact:pudhariswaroopa.11@gmail.com
-            <br>
-            <b>LinkedIn:</b>
-            <a href="https://www.linkedin.com/in/swaroopa-pudhari-101077291?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app"> linkedin.com/in/swaroopa-pudhari </a>
-            <br>
-            <b>Github:</b><a href="https://github.com/PudhariSwaroopa"> github.com/PudhariSwaroopa</a>
-        </h6>
-    </footer>
-    <script>
-        document.addEventListener("DOMContentLoaded", function () 
-        {
-            const sections = document.querySelectorAll('section');
-            sections.forEach((section, index) => {
-                section.style.animationDelay = `${1.5 + index * 0.5}s`; // Adjust the delay for each section
-            });
-        });
-    </script>
+<nav><div class="wrap navin">
+<a class="brand" href="#home">PS<span>.</span></a>
+<button class="menu" aria-label="Open navigation" onclick="document.querySelector('.links').classList.toggle('open')">☰</button>
+<div class="links">
+<a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#certifications">Certifications</a>
+</div>
+<a class="nav-cta" href="#contact">Let's connect ↗</a>
+</div></nav>
+<main>
+<header class="wrap hero" id="home">
+<div>
+<div class="eyebrow"><span class="pulse"></span> AI / ML • Generative AI • Software Development</div>
+<h1>Hi, I'm<br><span class="gradient">Swaroopa.</span></h1>
+<p>Computer Science student specializing in Artificial Intelligence & Machine Learning. I enjoy turning ideas into useful AI-powered applications — from computer vision systems to retrieval-augmented learning tools.</p>
+<div class="actions">
+<a class="btn primary" href="#projects">Explore my work <span>↘</span></a>
+<a class="btn secondary" href="mailto:pudhariswaroopa@gmail.com">Get in touch ↗</a>
+</div>
+<div class="mini-meta">
+<div><strong>8.72</strong>Current CGPA</div>
+<div><strong>2023–2027</strong>B.Tech • CMRIT</div>
+<div><strong>AI + ML</strong>Area of focus</div>
+</div>
+</div>
+<div class="visual" aria-label="Abstract AI developer illustration">
+<div class="orb"></div><div class="orbit"></div><div class="orbit two"></div>
+<div class="core-card">
+<div class="code-top"><i class="dot"></i><i class="dot"></i><i class="dot"></i></div>
+<div class="code">
+<div><span class="key">class</span> Swaroopa:</div>
+<div>&nbsp;&nbsp;focus = <span class="val">["AI", "ML"]</span></div>
+<div>&nbsp;&nbsp;builds = <span class="val">"useful things"</span></div>
+<div>&nbsp;&nbsp;learning = <span class="val">True</span></div>
+<div>&nbsp;&nbsp;def create(self):</div>
+<div>&nbsp;&nbsp;&nbsp;&nbsp;<span class="key">return</span> ideas_to_impact()</div>
+</div>
+</div>
+<div class="float-tag tag1">✦ Generative AI</div><div class="float-tag tag2">⌘ Python • ML</div><div class="float-tag tag3">◈ Computer Vision</div>
+</div>
+</header>
+
+<section id="about"><div class="wrap">
+<div class="section-head reveal"><div><div class="kicker">01 / A little about me</div><h2>Curious by nature.<br><span class="gradient">Builder by choice.</span></h2></div><p>I like exploring how intelligent systems work and applying them to practical problems.</p></div>
+<div class="about-grid">
+<div class="panel reveal">
+<p>I'm <strong>Pudhari Swaroopa</strong>, a B.Tech Computer Science and Engineering student specializing in Artificial Intelligence & Machine Learning at CMR Institute of Technology, Hyderabad.</p>
+<p>My interests include machine learning, deep learning, generative AI, retrieval-augmented generation and computer vision. Through projects and internships, I've worked on data preparation, model development, semantic retrieval and AI application workflows.</p>
+<p>I value clear problem-solving, experimentation and building technology that is understandable and genuinely useful.</p>
+</div>
+<div class="stats reveal">
+<div class="stat"><strong>8.72</strong><span>CGPA · B.Tech (latest reported)</span></div>
+<div class="stat"><strong>3+</strong><span>Featured AI/ML projects</span></div>
+<div class="stat"><strong>2026</strong><span>Amazon ML Summer School</span></div>
+<div class="stat"><strong>AI/ML</strong><span>Engineering focus</span></div>
+</div>
+</div>
+</div></section>
+
+<section id="skills"><div class="wrap">
+<div class="section-head reveal"><div><div class="kicker">02 / My toolkit</div><h2>Skills & technologies</h2></div><p>A growing toolkit across programming, machine learning and application development.</p></div>
+<div class="skills">
+<div class="skill reveal"><div class="ico">⌘</div><h3>Programming</h3><p>Python, Java, C, HTML, CSS, Object-Oriented Programming, Data Structures & Algorithms.</p></div>
+<div class="skill reveal"><div class="ico">◈</div><h3>Machine Learning</h3><p>Scikit-Learn, TensorFlow, Keras, Pandas, NumPy, transfer learning and computer vision.</p></div>
+<div class="skill reveal"><div class="ico">✳</div><h3>Generative AI</h3><p>LangChain, Pinecone, Ollama, Llama 3, RAG and prompt engineering.</p></div>
+<div class="skill reveal"><div class="ico">⌁</div><h3>Development tools</h3><p>Streamlit, REST APIs, Git and GitHub; building and connecting AI application workflows.</p></div>
+</div>
+</div></section>
+
+<section id="projects"><div class="wrap">
+<div class="section-head reveal"><div><div class="kicker">03 / Selected work</div><h2>Projects that turn<br><span class="gradient">ideas into systems.</span></h2></div><p>A selection of academic and independent work across AI, machine learning and developer tools.</p></div>
+<div class="projects">
+<article class="project reveal"><div class="project-top"><div class="project-icon">🧠</div><span class="status">Built</span></div><h3>Socratic Sidekick — DSA Mentor</h3><p>A RAG-based learning assistant designed to guide learners through data-structures-and-algorithms problems with hints and explanations instead of immediately giving away solutions. Uses semantic retrieval and a conversational interface.</p><div class="chips"><span>Python</span><span>Streamlit</span><span>LangChain</span><span>Pinecone</span><span>Ollama</span><span>Llama 3</span></div></article>
+<article class="project reveal"><div class="project-top"><div class="project-icon">🛰️</div><span class="status">In progress</span></div><h3>SENTINEL — ML Monitoring System</h3><p>A local-first monitoring project exploring system metrics, model and data signals, dashboards, and an AI investigator powered by a locally running language model. Designed to surface unusual behaviour and help investigate potential causes.</p><div class="chips"><span>Python</span><span>Monitoring</span><span>Local AI</span><span>Ollama</span><span>Dashboard</span></div></article>
+<article class="project reveal"><div class="project-top"><div class="project-icon">✈️</div><span class="status">Built</span></div><h3>Aircraft Damage Classification & Captioning</h3><p>A computer-vision workflow combining VGG16 transfer learning to classify aircraft damage such as dents and cracks with BLIP-generated captions describing the image.</p><div class="chips"><span>TensorFlow</span><span>Keras</span><span>VGG16</span><span>BLIP</span><span>Computer Vision</span></div></article>
+<article class="project reveal"><div class="project-top"><div class="project-icon">💊</div><span class="status">Academic project</span></div><h3>Smart Pill Identification & Usage Prediction</h3><p>A deep-learning-based pill identification project using MobileNet across 20 medication classes, supported by a pill information dataset and a Flask application workflow.</p><div class="chips"><span>Deep Learning</span><span>MobileNet</span><span>Python</span><span>Flask</span><span>Computer Vision</span></div></article>
+<article class="project reveal"><div class="project-top"><div class="project-icon">🌧️</div><span class="status">Built</span></div><h3>Rainfall Prediction Classifier</h3><p>An ML classification project using historical weather data, with data preprocessing, feature engineering, hyperparameter tuning and cross-validation.</p><div class="chips"><span>Python</span><span>Pandas</span><span>NumPy</span><span>Scikit-Learn</span></div></article>
+</div>
+</div></section>
+
+<section id="experience"><div class="wrap">
+<div class="section-head reveal"><div><div class="kicker">04 / Experience & learning</div><h2>Where I've learned<br><span class="gradient">by doing.</span></h2></div><p>Internship experience and structured technical learning.</p></div>
+<div class="timeline">
+<div class="item reveal"><small>JUN 2026 – AUG 2026</small><h3>AI Annotation Intern · TAO Digital Solutions</h3><p>Annotated images and videos and performed data validation and quality assurance for machine-learning training data.</p></div>
+<div class="item reveal"><small>INTERNSHIP</small><h3>AI Tools & Application Development Intern · Vault of Codes</h3><p>Developed AI-powered applications and chatbot workflows using Python and LLM prompting.</p></div>
+<div class="item reveal"><small>VIRTUAL INTERNSHIP</small><h3>AI-ML Virtual Intern · Google Developers & AICTE (EduSkills)</h3><p>Applied data preprocessing and evaluation techniques through AI/ML fundamentals exercises.</p></div>
+<div class="item reveal"><small>JUL – AUG 2026</small><h3>Amazon ML Summer School 2026</h3><p>Selected participant in a programme covering deep learning, computer vision, NLP, transformers and large language models.</p></div>
+</div>
+</div></section>
+
+<section id="certifications"><div class="wrap">
+<div class="section-head reveal"><div><div class="kicker">05 / Continuous learning</div><h2>Certifications & achievements</h2></div><p>Coursework and learning experiences that have strengthened my technical foundation.</p></div>
+<div class="cert-grid">
+<div class="cert reveal">Microsoft Python Development Professional Certificate<span>Microsoft · Coursera · Dec 2026</span></div>
+<div class="cert reveal">IBM AI Engineering Professional Certificate<span>IBM · Coursera</span></div>
+<div class="cert reveal">Introduction to Deep Learning & Neural Networks with Keras<span>IBM · Coursera</span></div>
+<div class="cert reveal">AI Fundamentals with Capstone Project<span>IBM SkillsBuild</span></div>
+<div class="cert reveal">Generative AI Foundations & Advanced Generative AI coursework<span>Infosys Springboard</span></div>
+<div class="cert reveal">Google Cloud Study Jams 2025<span>Google Cloud Platform + AI</span></div>
+<div class="cert reveal">Smart Interviews — Advanced DSA<span>Advanced problem-solving training</span></div>
+<div class="cert reveal">Deloitte Technology Job Simulation<span>Forage · Coding and software development tasks</span></div>
+</div>
+</div></section>
+
+<section id="contact"><div class="wrap">
+<div class="contact reveal">
+<div class="kicker">06 / What's next?</div>
+<h2>Have an idea?<br><span class="gradient">Let's build something.</span></h2>
+<p>I'm always interested in connecting with people working on AI, machine learning and meaningful software projects.</p>
+<a class="btn primary" href="mailto:pudhariswaroopa@gmail.com">Email me ↗</a>
+<div class="socials">
+<a href="https://www.linkedin.com/in/swaroopa-pudhari-92572731a/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+<a href="https://github.com/PudhariSwaroopa" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+<a href="mailto:pudhariswaroopa@gmail.com">Email ↗</a>
+</div>
+</div>
+</div></section>
+</main>
+<footer><div class="wrap foot"><span>© 2026 Pudhari Swaroopa</span><span>Designed with curiosity & a little bit of code.</span></div></footer>
+<script>
+const observer = new IntersectionObserver(entries => {
+  entries.forEach(entry => { if (entry.isIntersecting) { entry.target.classList.add('show'); observer.unobserve(entry.target); } });
+},{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+document.querySelectorAll('.links a').forEach(a => a.addEventListener('click',()=>document.querySelector('.links').classList.remove('open')));
+</script>
 </body>
 </html>
